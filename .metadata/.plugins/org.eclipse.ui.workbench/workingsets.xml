@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workingSetManager>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754286758675_0" label="Java Main Sources" name="Java Main Sources"/>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754286758688_1" label="Java Test Sources" name="Java Test Sources"/>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754646131648_10" label="samples-springbpoot" name="samples-springbpoot">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/samples-springbpoot" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754905191608_11" label="sutherland-library-app" name="sutherland-library-app">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/sutherland-library-app" type="4"/>
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/sutherland-login" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754997603975_12" label="creditscore-service" name="creditscore-service">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/creditscore-service" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1755062465976_13" label="loan-service" name="loan-service">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/loan-service" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1755075694083_14" label="sutherland-eureka-server" name="sutherland-eureka-server">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/sutherland-eureka-server" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1755149908804_15" label="sutherland-gateway-service" name="sutherland-gateway-service">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/sutherland-gateway-service" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1755170032427_16" label="sutherland-config-server" name="sutherland-config-server">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/sutherland-config-server" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1755170234585_17" label="sutherland-config-server-client" name="sutherland-config-server-client">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/sutherland-config-server-client" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1755170545416_18" label="sutherland-loan-service" name="sutherland-loan-service">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/sutherland-loan-service" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1755689854519_19" label="sutherland-book-app" name="sutherland-book-app">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/sutherland-book-app" type="4"/>
+</workingSet>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754286759325_2" label="Window Working Set" name="Aggregate for window 1754286759325"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754290797507_3" label="Window Working Set" name="Aggregate for window 1754290797506"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754298093728_4" label="Window Working Set" name="Aggregate for window 1754298093728"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754300170370_5" label="Window Working Set" name="Aggregate for window 1754300170370"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754368293269_6" label="Window Working Set" name="Aggregate for window 1754368293269"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754375700387_7" label="Window Working Set" name="Aggregate for window 1754375700387"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754383707576_8" label="Window Working Set" name="Aggregate for window 1754383707576"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1754385552311_9" label="Window Working Set" name="Aggregate for window 1754385552311"/>
+</workingSetManager>

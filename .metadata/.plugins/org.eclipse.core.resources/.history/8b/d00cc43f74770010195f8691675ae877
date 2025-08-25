@@ -1,0 +1,10 @@
+package com.sutherland.loanapp.entity;
+
+public class LoanAppEntiy {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,49 @@
+package sample;
+
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class StudentList {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		ArrayList<Student> list = new ArrayList<Student>();
+		Scanner scanner = new Scanner(System.in);
+		
+		
+		int n = scanner.nextInt() ;
+		
+		for(int i=0;i<n;i++)
+		{
+			int regNo = scanner.nextInt();
+			String name = scanner.nextLine();
+			int sub1 = scanner.nextInt();
+			int sub2 = scanner.nextInt();
+			int sub3 = scanner.nextInt();
+			double marks = sub1+sub2+sub3;
+			
+			list.add(new Student(regNo,name,sub1,sub2,sub3,marks));
+			
+			
+			
+		}
+		int i=1;
+		
+		
+		for(Student st:list)
+		{
+			double marks = st.getMarks();
+			if(marks>=40)
+			{
+				System.out.println("Student " + i + " passed" );
+			}
+			i++;
+		}
+		
+		
+		
+
+	}
+
+}

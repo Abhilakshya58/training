@@ -1,0 +1,23 @@
+package sample;
+
+import java.util.ArrayList;
+
+public class EmploeeList {
+	
+	public static void main(String[] args)
+	{
+		ArrayList<Employee> empList = new ArrayList<Employee>();
+		
+		empList.add(new Employee(100,"gggg",101));
+		empList.add(new Employee(102,"ggggh",1023));
+		
+		
+		for(Employee emp:empList)
+		{
+			System.out.println(emp.getCode() + " " + emp.getEmpName() + " " + emp.getSalary());
+		}
+	}
+	
+	
+
+}

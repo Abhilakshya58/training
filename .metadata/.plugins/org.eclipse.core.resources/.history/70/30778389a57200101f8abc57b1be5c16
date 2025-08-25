@@ -1,0 +1,23 @@
+package jdbcapp;
+
+import java.sql.DriverManager;
+import java.sql.SQLException;
+
+import oracle.jdbc.driver.OracleDriver;
+
+public class TestDatabase {
+
+	public static void main(String[] args) throws SQLException {
+		// TODO Auto-generated method stub
+		
+		
+		DriverManager.registerDriver(new OracleDriver());
+		String url = "jdbc:oracle:thin:@10.33.54.43:1521:xe";
+		DriverManager.getConnection(url,"abhilakshya","12345");
+		System.out.println("connected");
+		
+		
+
+	}
+
+}

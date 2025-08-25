@@ -1,0 +1,30 @@
+package com.sutherland.login.service;
+
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.sutherland.library.entity.Book;
+import com.sutherland.login.entity.LoginEntity;
+import com.sutherland.login.repo.LoginRepo;
+
+@Service
+
+public class LoginServiceImpl {
+	
+	@Autowired
+	LoginRepo repo;
+	
+	@Override
+	public void addUser(LoginEntity login) {
+		Optional<LoginEntity> bk = repo.findById(login.getUserId());
+	}
+	
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

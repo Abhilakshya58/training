@@ -1,0 +1,14 @@
+package sample;
+
+public class Moju {
+	
+	public static void main(String[] args) {
+		int cat = 5;
+		switch(cat) {
+		case 1 -> System.out.println("its 1");
+		case 2 -> System.out.println("its 2");
+		default -> System.out.println("its pta nhi");
+		}
+	}
+
+}

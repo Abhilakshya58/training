@@ -1,0 +1,41 @@
+package com.sutherland.login.service;
+
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.sutherland.login.entity.LoginEntity;
+import com.sutherland.login.repo.LoginRepo;
+
+@Service  // This annotation tells Spring to manage this class as a bean
+public class LoginServiceImpl implements LoginService {
+    
+    @Autowired
+    LoginRepo repo;
+
+    // Add user to the repository
+    @Override
+    public void addUser(LoginEntity login) {
+        Optional<LoginEntity> existingUser = repo.findById(login.getUserId());
+        if (!existingUser.isPresent()) {
+            repo.save(login);
+        }
+    }
+
+    // Get user by userId (returns the LoginEntity)
+    @Override
+    public LoginEntity getUserById(int userId) {
+        Optional<LoginEntity> user = repo.findById(userId);
+        return user.orElse(null); // Returns null if no user found
+    }
+
+    // Validate username and password (login authentication)
+    public boolean validateUser(String username, String password) {
+        Optional<LoginEntity> user = repo.findByUserName(username); // Custom method in the repo
+        if (user.isPresent() && user.get().getPassword().equals(password)) {
+            return true;
+        }
+        return false;
+    }
+}

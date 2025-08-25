@@ -1,0 +1,17 @@
+package com.sutherland.login;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+import com.sutherland.library.SutherlandLibraryAppApplication;
+
+@SpringBootApplication
+
+public class LoginMain {
+
+	public static void main(String[] args) {
+		SpringApplication.run(LoginMain.class, args);
+
+	}
+
+}

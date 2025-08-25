@@ -1,0 +1,5 @@
+package com.sutherland.loanapp.controller;
+
+public class LoanAppController {
+
+}

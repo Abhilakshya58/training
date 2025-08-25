@@ -1,0 +1,10 @@
+package jbased;
+
+public class Account {
+	
+	private int accNo;
+	private String name;
+	private int balance;
+	
+
+}

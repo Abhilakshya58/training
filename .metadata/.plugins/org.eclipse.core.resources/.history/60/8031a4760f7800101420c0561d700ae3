@@ -1,0 +1,10 @@
+package com.sutherland.loan.dto;
+
+public class CreditScore {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,9 @@
+/**
+ * 
+ */
+/**
+ * 
+ */
+module jdbcapp {
+	requires java.sql;
+}

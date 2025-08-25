@@ -1,0 +1,11 @@
+package sample;
+
+@FunctionalInterface
+
+
+public interface Demo {
+	
+	int add (int x,int y);
+	
+
+}

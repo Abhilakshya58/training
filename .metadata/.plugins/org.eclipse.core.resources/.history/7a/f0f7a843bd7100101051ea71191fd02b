@@ -1,0 +1,15 @@
+package sample;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class BookInfo {
+	
+	public static void main(String[] args) {
+		Map<Integer,Book> data = new HashMap<Integer,Book>();
+		data.put(1,new Book(10,"arjiyan","mayank",1000));
+		System.out.println(data);
+		
+	}
+
+}

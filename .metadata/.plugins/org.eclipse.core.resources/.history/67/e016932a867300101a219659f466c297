@@ -1,0 +1,40 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+     http://www.springframework.org/schema/beans/spring-beans-4.0.xsd
+     http://www.springframework.org/schema/context
+     http://www.springframework.org/schema/context/spring-context-4.0.xsd">
+    
+    <bean id="empl" class="core.Student"> 
+    <constructor-arg name = "regNo" value = "404"></constructor-arg>
+    <constructor-arg name = "stdName" value = "fobiyaa"></constructor-arg>
+    
+    <property name="regNo" value = "101"></property>
+    <property name = "stdName" value = "mayank"></property>
+    
+    </bean> 
+    <bean id="stu" class="core.Student"> 
+    <constructor-arg name = "regNo" value = "304"></constructor-arg>
+    <constructor-arg name = "stdName" value = "paani"></constructor-arg>
+    
+    
+    
+    </bean> 
+    
+    <bean id = "emp" class = "core.Employee">
+    
+    <property name="code" value = "101"></property>
+    <property name = "name" value = "arjyan"></property>
+        <property name = "adr" ref="address"></property>
+    
+    
+    </bean>
+    
+    <bean id = "address" class = "core.Address">
+        <property name = "city" value = "Hyderbad"></property>
+    </bean>
+    
+    
+    
+</beans>

@@ -1,0 +1,20 @@
+package com.sutherland.loanapp.repo;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.sutherland.loanapp.entity.LoanAppEntiy;
+
+
+
+@Repository
+
+
+public class LoanAppRepo extends JpaRepository<LoanAppEntity, String> {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

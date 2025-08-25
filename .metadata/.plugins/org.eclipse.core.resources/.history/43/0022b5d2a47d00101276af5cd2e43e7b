@@ -1,0 +1,11 @@
+package com.sutherland.login.service;
+
+import com.sutherland.login.entity.LoginEntity;
+
+public interface LoginService {
+	
+	void addBook(LoginEntity login);
+	LoginEntity getUserById(int userId);
+	
+
+}

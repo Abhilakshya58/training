@@ -1,0 +1,15 @@
+package com.sutherland.loanapp;
+
+import org.springframework.boot.SpringApplication;
+
+
+public class LoanApp {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		SpringApplication.run(LoanApp.class, args);
+
+	}
+
+}
